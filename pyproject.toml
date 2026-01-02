@@ -1,0 +1,22 @@
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+exclude = '''
+/(
+  \.venv
+| data
+| models
+| reports
+| notebooks
+)/
+'''
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+fix = true
+exclude = [".venv", "data", "models", "reports", "notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = []
